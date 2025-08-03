@@ -1,0 +1,21 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Intern Dashboard</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <div class="wrapper">
+        <h2>Welcome to Dashboard</h2>
+        <p><strong>Name:</strong> {{ intern.name }}</p>
+        <p><strong>Referral Code:</strong> {{ intern.referral_code }}</p>
+        <p><strong>Total Donations:</strong> ₹{{ intern.total_donations }}</p>
+        <p><strong>Rewards:</strong> {{ intern.rewards }}</p>
+
+        <a href="{% url 'leaderboard_page' %}">
+            <button>View Leaderboard</button>
+        </a>
+    </div>
+</body>
+</html>
