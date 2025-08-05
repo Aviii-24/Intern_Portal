@@ -8,7 +8,7 @@ A simple full stack intern portal built using Django. It consists of a login pag
 
 | Login Page | Dashboard Page | Leaderboard Page |
 |------------|----------------|------------------|
-| ![Login](Screenshots/loginss.png) | ![Dashboard](Screenshots/interndashboradss.png) | ![Leaderboard](Screenshots/leaderboardss.png) |
+| ![Login](Screenshots/loginss.png) | ![Dashboard](Screenshots/interndashboardss.png) | ![Leaderboard](Screenshots/leaderboardss.png) |
 
 ---
 
